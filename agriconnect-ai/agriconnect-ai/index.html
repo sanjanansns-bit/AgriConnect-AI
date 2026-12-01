@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AgriConnect AI - farmers sell directly to buyers through live competitive bidding." />
+  <title>AgriConnect AI</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌾</text></svg>" />
+  <!-- Fonts (if offline, the browser's own fonts are used automatically) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Kannada:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!--
+    AgriConnect AI — browser version.
+    Open this file by double-clicking it. No installation needed.
+    All data is saved in this browser (localStorage).
+    Tip: open the site in 2–3 tabs and log in as a farmer and different buyers
+    to see live bidding update across tabs.
+  -->
+  <div class="demo-banner">Hackathon prototype · data is saved in this browser · wallet money is <b>simulated</b> · market prices are <b>sample data</b></div>
+  <header class="nav" id="nav"></header>
+  <main id="app" tabindex="-1"></main>
+  <footer class="site-footer" id="footer"></footer>
+  <div id="modal-root"></div>
+  <div id="toasts" aria-live="polite"></div>
+
+  <noscript><p style="padding:20px">Please enable JavaScript to use AgriConnect AI.</p></noscript>
+
+  <!-- Core (order matters) -->
+  <script src="js/config.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/images.js"></script>
+  <script src="js/fx.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/db.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/seed.js"></script>
+  <script src="js/services.js"></script>
+  <script src="js/market.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/bot.js"></script>
+  <!-- Pages -->
+  <script src="js/pages/public.js"></script>
+  <script src="js/pages/auth.js"></script>
+  <script src="js/pages/marketplace.js"></script>
+  <script src="js/pages/bidding.js"></script>
+  <script src="js/pages/farmer.js"></script>
+  <script src="js/pages/buyer.js"></script>
+  <script src="js/pages/assistant.js"></script>
+  <script src="js/pages/market-intel.js"></script>
+  <script src="js/pages/shop.js"></script>
+  <script src="js/pages/common.js"></script>
+  <script src="js/pages/admin.js"></script>
+  <!-- Router (starts the app) -->
+  <script src="js/app.js"></script>
+</body>
+</html>
